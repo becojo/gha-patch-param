@@ -1,0 +1,21 @@
+[project]
+name = "gha-patch-param"
+version = "0.1.0"
+description = "Utility to update parameters of GitHub Actions workflows"
+readme = "README.md"
+authors = [
+    { name = "becojo", email = "becojo@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ast-grep-py>=0.40.5",
+    "pydantic>=2.12.5",
+    "requests>=2.32.5",
+]
+
+[project.scripts]
+gha-patch-param = "gha_patch_param.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.16,<0.10.0"]
+build-backend = "uv_build"
